@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erling Haaland</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #07111f, #102b46);
+            min-height: 100vh;
+            color: white;
+        }
+
+        .contenedor {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            padding: 70px 20px;
+        }
+
+        /* TÍTULO */
+        .titulo {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .titulo h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, #00c6ff, #7b61ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .titulo p {
+            color: #b8c5d6;
+            font-size: 17px;
+        }
+
+        /* CONTENEDOR DE CAJAS */
+        .cajas {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        /* CAJAS */
+        .caja {
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 20px;
+            padding: 35px 30px;
+            backdrop-filter: blur(12px);
+
+            box-shadow:
+                0 15px 35px rgba(0, 0, 0, 0.25);
+
+            transition: all 0.3s ease;
+        }
+
+        .caja:hover {
+            transform: translateY(-10px);
+            border-color: #00c6ff;
+
+            box-shadow:
+                0 20px 45px rgba(0, 198, 255, 0.18);
+        }
+
+        .icono {
+            width: 55px;
+            height: 55px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background: linear-gradient(135deg, #00c6ff, #7b61ff);
+            border-radius: 14px;
+
+            font-size: 27px;
+            margin-bottom: 25px;
+        }
+
+        .caja h2 {
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .caja p {
+            color: #b8c5d6;
+            line-height: 1.7;
+            font-size: 15px;
+            margin-bottom: 25px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .cajas {
+                grid-template-columns: 1fr;
+            }
+
+            .titulo h1 {
+                font-size: 35px;
+            }
+
+            .caja {
+                max-width: 600px;
+                width: 100%;
+                margin: auto;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .contenedor {
+                width: 95%;
+                padding: 45px 15px;
+            }
+
+            .titulo h1 {
+                font-size: 29px;
+            }
+
+            .titulo p {
+                font-size: 15px;
+            }
+
+            .caja {
+                padding: 28px 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <div class="titulo">
+            <h1>Erling Haaland</h1>
+            <p>
+                 futbolista profesional noruego y delantero del Manchester City F.C.
+            </p>
+        </div>
+
+        <section class="cajas">
+
+            
+            <div class="caja">
+                <div class="icono">⚽</div>
+
+                <h2>Resumen</h2>
+
+                <p>
+                    Erling Braut Haaland (nacido como Håland, Leeds, Inglaterra, 21 de julio de 2000) es un futbolista noruego que juega como delantero en el Manchester City F. C. de la Premier League de Inglaterra.
+
+Prolífico goleador, es reconocido por su ritmo, fuerza y atléticos movimientos con y sin balón, y es frecuentemente considerado como uno de los mejores delanteros de la actualidad, así como uno de los mejores futbolistas jóvenes del mundo. Fue galardonado con el Golden Boy de 2020, premio al mejor futbolista del fútbol europeo menor de 21 años, y considerado como el Balón de Oro a los jugadores jóvenes del panorama internacional.
+                </p>
+            </div>
+
+        
+            <div class="caja">
+                <div class="icono">🚀</div>
+
+                <h2>Crecimiento</h2>
+
+                <p>
+                    Nació en Leeds, Inglaterra, cuando su padre Alf-Inge Håland jugaba para el Leeds United en la Premier League en ese momento. En 2004, a la edad de tres años, se mudó a Bryne, Noruega, la ciudad natal de sus padres. Además de jugar al fútbol desde una edad temprana, participó en varios otros deportes cuando era niño, como balonmano, golf y atletismo.[25] También supuestamente logró un récord mundial en su categoría de edad para el salto de longitud en parada cuando tenía cinco años, con una distancia registrada de 1,63 metros en 2006.
+                </p>
+            </div>
+
+            
+            <div class="caja">
+                <div class="icono">🛡️</div>
+
+                <h2>Mundial 2026</h2>
+
+                <p>
+                    El 16 de junio de 2026 disputó su primer encuentro en una Copa del Mundo. Anotó dos goles en la primera parte del triunfo frente a Irak que le sirvieron para convertirse en el máximo goleador histórico de Noruega en la competición. Volvió a marcar un doblete en el siguiente partido contra Senegal y, en dieciseisavos de final, consiguió el tanto de la victoria ante Costa de Marfil. Otros dos goles suyos siriveron para derrotar a Brasil en los octavos de final y clasificar a Noruega para los cuartos de final por primera vez
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
